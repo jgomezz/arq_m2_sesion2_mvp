@@ -7,4 +7,4 @@
     - Titulo
     - Saber si esta completada o no
 
-<img src="imagenes/mvc.png" alt="MVC">
+<img src="imagenes/mvp.png" alt="MVC">
